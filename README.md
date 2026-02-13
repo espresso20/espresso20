@@ -38,17 +38,14 @@ I specialize in designing enterprise cloud architectures, security solutions, an
 
 ### 📫 Business Card
 
-```
-╔══════════════════════════════════════╗
-║                                      ║
-║   Adam Roffler                       ║
-║   Principal Cloud / DevOps Engineer  ║
-║                                      ║
-║   🌐 adamroffler.com                 ║
-║   🐙 github.com/espresso20           ║
-║                                      ║
-╚══════════════════════════════════════╝
-```
+
+Adam Roffler
+Principal Cloud / DevOps Engineer  
+
+🌐 **[adamroffler.com](https://www.adamroffler.com)**
+
+
+
 
 ---
 
