@@ -27,6 +27,8 @@ I specialize in designing enterprise cloud architectures, security solutions, an
 
 ### 📜 Certifications
 
+- GCP Certified Professional Architect
+- GCP Certified Cloud Engineer - Associate
 - AWS Certified Solutions Architect – Associate
 - AWS Certified Developer – Associate
 - AWS Certified SysOps Administrator – Associate
